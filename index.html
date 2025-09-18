@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commission Prices Calculator</title>
+    
+</head>
+<body>
+    <h1> Calculate your prices here!</h1>
+    
+    <div>
+        <h3>Commission Type</h3>
+            <label for="commission_type"> Choose your commission type:</label>
+    
+            <select name="commission_type" id="commission_type">
+                <option value="Icons">Icons</option>
+                <option value="Bust Up">Bust Up</option>
+                <option value="Half Body">Half Body</option>
+                <option value="Full Body">Full Body</option>
+                <option value="Chibi">Chibi</option>
+            </select>
+
+        <h3> Currency Type:</h3>
+            <label for = "currency_type"> Choose your currency type:</label>
+
+            <select name="currency_type" id="currency_type">
+                <option value = "USD">USD</option>
+                <option value = "PHP">PHP</otpion>
+            </select>
+    
+        <h3>Charge/hr:</h3>
+            <label for="charge_rate"> Enter your rate/hr here:</label>
+            <input type ="number" id="charge_rate" name="charge_rate" placeholder="0">
+
+        <h3>Time Spent:</h3>
+            <label for="time_spent">How long did it take you to finish? (hours) </label>
+            <input type ="number" id="time_spent" name="time_spent" placeholder="0">
+    </div>
+
+    <div>
+        <br> <li><input type="button" class="button" value="START" onclick="calcTotal()"></li>
+
+        <script src="index.js"></script>
+    </div>
+
+     <p id="total"></p>
+    
+
+</body>
+</html>
